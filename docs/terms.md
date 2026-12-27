@@ -49,6 +49,8 @@ Welcome to ExoRealms ("ExoRealms," "we," "us," or "our"), a community-driven pla
 
 2.7 **No Endorsement**: User Content reflects the views and opinions of the submitting user only, and does not represent the views of ExoRealms. We do not endorse any User Content or any opinion expressed therein.
 
+2.8 **Community Guidelines**: You also agree to comply with our [Community Guidelines](https://exorealms.com/policies/community), which define and prohibit objectionable content and behavior and are incorporated into these Terms by reference. If these Terms and the Community Guidelines conflict, these Terms control.
+
 ---
 
 **3. Digital Millennium Copyright Act (DMCA) Compliance**

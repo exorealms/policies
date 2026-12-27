@@ -1,4 +1,4 @@
-pri## Community Guidelines
+## Community Guidelines
 
 Effective Date: May 16, 2026
 
@@ -23,6 +23,8 @@ When in doubt about whether something is allowed, ask yourself: *does this make 
 ---
 
 **2. Post Responsibly**
+
+Content that violates any of the rules in this section is objectionable content and is prohibited on ExoRealms. Communities may add their own rules, but they may not relax these baseline standards.
 
 2.1 **Keep It Legal**: Do not post anything that is illegal, that facilitates illegal activity, or that violates anyone else's rights.
 
